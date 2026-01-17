@@ -141,7 +141,7 @@ export default function LoginPage() {
               <div className="mt-6 space-y-3">
                 <button
                   onClick={handleGuestLogin}
-                  className="w-full border border-purple-500 text-purple-600 py-3 rounded-lg font-semibold hover:bg-purple-50 transition-colors"
+                  className="w-full border-2 border-purple-500 text-purple-600 py-3 rounded-lg font-semibold hover:bg-purple-50 transition-colors"
                 >
                   Continue as Guest
                 </button>

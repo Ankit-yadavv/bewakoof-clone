@@ -120,7 +120,7 @@ export default function WomensPage() {
           {/* Filters Sidebar */}
           <div className="lg:w-64 space-y-6">
             {/* Search */}
-            <div className="bg-white p-6 rounded-xl border border-pink-100 shadow-sm">
+            <div className="bg-gradient-to-br from-pink-50 to-purple-50 p-6 rounded-xl border border-pink-100 shadow-sm">
               <h3 className="font-semibold text-gray-900 mb-4">Search</h3>
               <input
                 type="text"
@@ -132,7 +132,7 @@ export default function WomensPage() {
             </div>
 
             {/* Brand Filter */}
-            <div className="bg-white p-6 rounded-xl border border-pink-100 shadow-sm">
+            <div className="bg-gradient-to-br from-pink-50 to-purple-50 p-6 rounded-xl border border-pink-100 shadow-sm">
               <h3 className="font-semibold text-gray-900 mb-4">Brand</h3>
               <select
                 value={selectedBrand}
@@ -147,7 +147,7 @@ export default function WomensPage() {
             </div>
 
             {/* PLP Filter */}
-            <div className="bg-white p-6 rounded-xl border border-pink-100 shadow-sm">
+            <div className="bg-gradient-to-br from-pink-50 to-purple-50 p-6 rounded-xl border border-pink-100 shadow-sm">
               <h3 className="font-semibold text-gray-900 mb-4">Category</h3>
               <select
                 value={selectedPLP}
@@ -162,7 +162,7 @@ export default function WomensPage() {
             </div>
 
             {/* Sort */}
-            <div className="bg-white p-6 rounded-xl border border-pink-100 shadow-sm">
+            <div className="bg-gradient-to-br from-pink-50 to-purple-50 p-6 rounded-xl border border-pink-100 shadow-sm">
               <h3 className="font-semibold text-gray-900 mb-4">Sort By</h3>
               <select
                 value={sortBy}
